@@ -1,5 +1,5 @@
 My products:
-- ♟️ [chessai.site](https://chessai.site) (mirror: [chessai-site.pages.dev](https://chessai-site.pages.dev)): a chess teacher that coaches you as you play
+- ♟️ [chessai.site](https://chessai.site) (mirrors: [chessai-site.pages.dev](https://chessai-site.pages.dev), [chessai-site.web.app](https://chessai-site.web.app), [chessai-site.firebaseapp.com](https://chessai-site.firebaseapp.com)): a chess teacher that coaches you as you play
 - 🎼 [musicsheets.in](https://musicsheets.in) (mirror: [musicsheets.vercel.app](https://musicsheets.vercel.app)): Indian classical music sheets, Western staff and sargam side by side, with playback
 - 🔎 [crimecases.in](https://crimecases.in) (old address: [crimewiki.site](https://crimewiki.site), redirects): researched long-form crime cases
 
